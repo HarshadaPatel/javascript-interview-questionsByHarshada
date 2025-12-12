@@ -1,3 +1,4 @@
+🚀 Launching My JavaScript Interview Question Series!
 I’m excited to announce that I’ll be starting a new series right here on LinkedIn: JavaScript Interview Questions & Answers 🎯
 
 💡 The goal:
