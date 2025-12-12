@@ -1,15 +1,23 @@
+I’m excited to announce that I’ll be starting a new series right here on LinkedIn: JavaScript Interview Questions & Answers 🎯
 
-# 🚀 JavaScript Interview Question Series
+💡 The goal:
 
-This repository hosts my LinkedIn series on **JavaScript Interview Questions & Answers**.  
-The goal is to help developers prepare for interviews and strengthen their JS fundamentals.
+Help developers prepare for interviews
 
-## 📌 Topics Covered
-- Closures
-- Promises
-- Async/Await
-- Event Loop
-- ES6+ Features
-- And more...
+Share practical insights into core JavaScript concepts
 
-Stay tuned for regular updates!
+Build a community of learners and problem-solvers
+
+🔑 What to expect:
+
+Daily/weekly posts with one interview-style question
+
+Clear explanations and sample answers
+
+Coverage of topics like closures, promises, async/await, event loop, ES6+ features, and more
+
+👉 Whether you’re a beginner brushing up your basics or an experienced developer aiming for your next big role, this series will have something valuable for you.
+
+Stay tuned for the first question dropping soon! Let’s learn, grow, and crack those interviews together 💪
+
+#JavaScript #InterviewPreparation #Coding #WebDevelopment #LearningTogether
